@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Build
+dist/
+build/
+
+# Misc
+.DS_Store
+*.zip
+__MACOSX/
+*.log
+.env
+.env.local
